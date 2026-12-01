@@ -92,7 +92,8 @@ export function getAllProjects(locale: string = "id"): Project[] {
       };
     });
 
-  return projects;
+  // Urutkan berdasarkan frontmatter `order` (kecil dulu); tanpa `order` dianggap 0
+  return projects.sort((a, b) => Number(a.meta.order ?? 0) - Number(b.meta.order ?? 0));
 }
 
 export function getProjectSlugs(locale: string = "id"): string[] {

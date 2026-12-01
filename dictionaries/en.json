@@ -46,10 +46,10 @@
         "company": "Dana Pensiun Pegawai Perum Peruri (DAPETRI)",
         "logo": "/images/logos/dapetri.png",
         "role": "Freelance Web Developer",
-        "period": "Apr 2026 - Jun 2026",
+        "period": "Apr 2026 - Present",
         "location": "Remote",
         "description": [
-          "eveloped a web-based pensioner survival verification (self-reporting) system for approximately 1,600 participants, designed to replace manual verification via telephone by one administrative staff member a process that could take up to one day per participant.",
+          "Developed a web-based pensioner survival verification (self-reporting) system for approximately 1,600 participants, designed to replace manual verification via telephone by one administrative staff member a process that could take up to one day per participant.",
           "Built a self-reporting feature using live capture of a facial photo and ID card via the device’s camera, with an interface and login workflow designed to be senior-friendly.",
           "Secured personal data and identity documents (ID cards, family cards) using AES-256-CBC and a unique key per retiree (SHA-256), as well as PIN hashing with Bcrypt.",
           "Designed an audit log that records data values before and after each change to track administrative activities.",
