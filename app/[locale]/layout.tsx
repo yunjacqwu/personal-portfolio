@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: "Muhammad Febriansyah",
     images: [
       {
-        url: "/images/hero.webp",
+        url: "/images/hero1.jpg",
         width: 1200,
         height: 630,
         alt: "Muhammad Febriansyah Portfolio Thumbnail",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Muhammad Febriansyah | Fullstack Developer",
     description: "Portofolio interaktif dan modern dari seorang Fullstack Developer.",
-    images: ["/images/hero.webp"],
+    images: ["/images/hero1.jpg"],
   },
 };
 
