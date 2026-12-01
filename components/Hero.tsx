@@ -132,7 +132,7 @@ export default function Hero({ dict }: HeroProps) {
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
               <div className="absolute top-10 left-10 text-white">
-                <h2 className="text-3xl font-black tracking-tight">Call me<span className="text-brand-amber"> (Brian)</span></h2>
+                <h2 className="text-3xl font-black tracking-tight">Call me<span className="text-brand-amber"> Brian</span></h2>
                 <p className="text-base font-bold text-white/80">Fullstack Developer</p>
               </div>
 
