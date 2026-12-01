@@ -66,7 +66,7 @@ export default function Contact({ dict }: ContactProps) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="flex-1 space-y-8"
+            className="flex-1 w-full min-w-0 space-y-8"
           >
             <div>
               <h2 className="text-4xl md:text-5xl font-black tracking-tight text-brand-text mb-4">
@@ -85,7 +85,7 @@ export default function Contact({ dict }: ContactProps) {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-brand-text/60 uppercase tracking-wide">Email</p>
-                  <a href="mailto:masfebriansyah2004@gmail.com" className="text-lg font-black text-brand-text hover:text-brand-purple transition-colors">
+                  <a href="mailto:masfebriansyah2004@gmail.com" className="text-lg font-black text-brand-text hover:text-brand-purple transition-colors break-all">
                     masfebriansyah2004@gmail.com
                   </a>
                 </div>

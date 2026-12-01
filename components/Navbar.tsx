@@ -122,7 +122,7 @@ export default function Navbar({ locale }: NavbarProps) {
               key={item.id} 
               href={item.path} 
               onClick={(e) => handleNavLinkClick(e, item.id)}
-              className="relative px-3 md:px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 transition-colors text-brand-text"
+              className="relative px-2 md:px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 transition-colors text-brand-text"
               title={item.name}
             >
               {isActive && (

@@ -37,7 +37,7 @@ export default function Hero({ dict }: HeroProps) {
       {/* Interactive Particles Background */}
       <InteractiveParticles />
 
-      <div className="flex flex-col-reverse md:flex-row items-center gap-12 md:gap-16 relative z-10">
+      <div className="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-16 relative z-10">
 
         {/* Kolom Kiri */}
         <motion.div
@@ -99,7 +99,7 @@ export default function Hero({ dict }: HeroProps) {
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex-1 flex justify-center md:justify-end"
+          className="flex-1 w-full hidden md:flex justify-center lg:justify-end"
         >
           <div
             className="relative w-full max-w-sm perspective-1000"
@@ -137,7 +137,7 @@ export default function Hero({ dict }: HeroProps) {
               </div>
 
               {/* Bento Detail Bawah: Glassmorphism elegan, transparan tanpa warna ngejreng */}
-              <div className="absolute bottom-6 left-6 right-6 flex items-center justify-between text-white p-4 bg-white/10 rounded-full shadow-lg backdrop-blur-md border border-white/10">
+              <div className="absolute bottom-6 left-3 right-3 md:left-6 md:right-6 flex items-center justify-between gap-2 text-white p-2 md:p-4 bg-white/10 rounded-full shadow-lg backdrop-blur-md border border-white/10">
                 <div className="flex items-center gap-3">
                   <Image
                     src="/images/hero5.jpg"
