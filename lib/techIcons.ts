@@ -12,6 +12,8 @@ const icons: Record<string, string> = {
   PostgreSQL: `${DEVICON}/postgresql/postgresql-original.svg`,
   JWT: `${DEVICON}/jwt/jwt-original.svg`,
   "Alpine.js": `${DEVICON}/alpinejs/alpinejs-original.svg`,
+  "Chart.js": `${DEVICON}/chartjs/chartjs-original.svg`,
+  JavaScript: `${DEVICON}/javascript/javascript-original.svg`,
   Postman: `${DEVICON}/postman/postman-original.svg`,
   GitHub: `${DEVICON}/github/github-original.svg`,
   Nextjs: `${DEVICON}/nextjs/nextjs-original.svg`,

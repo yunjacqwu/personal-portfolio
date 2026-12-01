@@ -12,11 +12,11 @@
     "ctaContact": "Hubungi Saya"
   },
   "about": {
-    "sectionTitle": "ABOUT ME",
+    "sectionTitle": "TENTANG SAYA",
     "greeting": "SAYA",
-    "name": "DEFT VALIAN",
+    "name": "MUHAMMAD FEBRIANSYAH",
     "role": "FULLSTACK DEVELOPER",
-    "bio": "Sebagai lulusan Sistem Informasi dan Software Engineer, saya berfokus mengubah kebutuhan bisnis yang kompleks menjadi aplikasi web yang efisien.\n\nDari digitalisasi alur kerja operasional hingga perancangan arsitektur frontend, saya menikmati proses membangun solusi full-stack dari nol yang terukur dan memberikan dampak nyata.",
+    "bio": "Sebagai lulusan Teknik Informatika dengan minat kuat pada Software Engineering dan Web Development, saya senang membangun aplikasi web yang menyelesaikan masalah praktis.\n\nSaya berpengalaman membuat sistem berbasis web, termasuk aplikasi pelaporan keamanan dan aplikasi pemantauan keanggotaan pensiunan. Saya bersemangat mempelajari teknologi baru dan mengembangkan perangkat lunak yang efisien, ramah pengguna, dan aman.",
     "downloadCv": "UNDUH CV"
   },
   "skills": {
@@ -29,32 +29,33 @@
     "technologiesLabel": "Teknologi yang Digunakan",
     "list": [
       {
-        "company": "PT Advics Manufacturing Indonesia",
-        "logo": "/images/logos/advics.png",
-        "role": "Fullstack Developer",
-        "period": "Aug 2025 - Feb 2026",
-        "location": "Karawang, Indonesia",
+        "company": "PT Telkom Witel Jakarta Centrum",
+        "logo": "/images/logos/telkom.png",
+        "role": "Web Developer Intern",
+        "period": "Apr 2025 - Jul 2025",
+        "location": "Jakarta, Indonesia",
         "description": [
-          "Menggantikan proses manual dengan membangun Sistem NG Scanning (integrasi QR) dan otomatisasi pipeline dokumen Scrap Evidence.",
-          "Membangun aplikasi inti yang scalable (Sistem Warehouse, Manajemen Aset IT, dan Help Desk) menggunakan ekosistem Laravel dan ReactJS.",
-          "Mengelola ribuan data secara konkuren dengan kecepatan tinggi menggunakan teknik seperti lazy loading pada lingkungan sistem yang berat.",
-          "Merombak antarmuka lama menggunakan Tailwind CSS, menciptakan aplikasi yang responsif dan intuitif bagi eksekutif kantor maupun staf lapangan."
+          "Mengembangkan Sistem Security Report berbasis web bersama satu rekan developer untuk menggantikan sistem sebelumnya dalam melaporkan aktivitas petugas security (24 jam, 3 shift), yang sebelumnya dilakukan lewat grup WhatsApp dan sulit direkap.",
+          "Merancang UI/UX di Figma dan mengimplementasikannya di React.js sebagai lead frontend developer: antarmuka mobile untuk petugas security (form laporan dan unggah foto) serta antarmuka desktop untuk admin (dashboard, manajemen petugas dan cabang, arsip laporan).",
+          "Mengintegrasikan frontend dengan backend (Node.js/Express.js) melalui REST API dengan autentikasi JWT berbasis peran.",
+          "Melakukan uji coba langsung bersama petugas security dan menyempurnakan UI berdasarkan masukan mereka: menambahkan filter laporan (cabang, jenis, rentang waktu) dan menyesuaikan ukuran elemen untuk perangkat mobile."
         ],
-        "technologies": ["Laravel", "ReactJS", "Tailwind CSS", "MySQL", "PostgreSQL"]
+        "technologies": ["React.js", "Node.js", "Express.js", "Tailwind CSS", "MySQL", "JWT", "Figma", "Postman", "GitHub"]
       },
       {
-        "company": "Vocasia",
-        "logo": "/images/logos/vocasia.png",
-        "role": "Frontend Developer",
-        "period": "Jan 2025 - Jun 2025",
+        "company": "Dana Pensiun Pegawai Perum Peruri (DAPETRI)",
+        "logo": "/images/logos/dapetri.png",
+        "role": "Freelance Web Developer",
+        "period": "Apr 2026 - Sekarang",
         "location": "Remote",
         "description": [
-          "Mengubah desain kompleks menjadi komponen web yang responsif, mobile-first, dan kompatibel di berbagai browser.",
-          "Menyelesaikan 8+ tugas frontend berskala besar menggunakan framework modern untuk meningkatkan fitur dan kapabilitas platform.",
-          "Terlibat aktif dalam sprint teknis mingguan dan rapat sinkronisasi untuk menyelaraskan alur pengembangan dengan target bisnis.",
-          "Meraih Sertifikat Penghargaan atas konsistensi dalam menghasilkan kode yang bersih (clean code) dan selesai lebih cepat dari tenggat waktu."
+          "Mengembangkan sistem verifikasi kelangsungan hidup pensiunan (self-reporting) berbasis web untuk sekitar 1.600 peserta, dirancang untuk menggantikan verifikasi manual lewat telepon oleh satu staf administrasi, yang bisa memakan waktu hingga satu hari per peserta.",
+          "Membangun fitur self-reporting dengan live capture foto wajah dan KTP melalui kamera perangkat, dengan antarmuka dan alur login yang dirancang ramah untuk lansia.",
+          "Mengamankan data pribadi dan dokumen identitas (KTP, kartu keluarga) menggunakan AES-256-CBC dengan kunci unik per pensiunan (SHA-256), serta hashing PIN dengan Bcrypt.",
+          "Merancang audit log yang mencatat nilai data sebelum dan sesudah setiap perubahan untuk melacak aktivitas administrasi.",
+          "Lolos 54 skenario black-box test (100%), dengan waktu enkripsi dokumen PDF hanya 8,47 ms untuk file 1,1 MB."
         ],
-        "technologies": ["NextJS", "TypeScript", "Tailwind CSS", "Gitlab", "Figma"]
+        "technologies": ["PHP", "Tailwind CSS", "MySQL", "Alpine.js", "Balsamiq"]
       }
     ]
   },
