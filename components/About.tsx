@@ -18,14 +18,14 @@ interface AboutProps {
 export default function About({ dict }: AboutProps) {
   return (
     <section id="about" className="scroll-mt-14 py-8 md:py-12 ">
-      <div className="flex flex-col md:flex-row items-center gap-12 md:gap-16 max-w-5xl mx-auto px-6">
+      <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16 max-w-5xl mx-auto px-6">
         {/* KOLOM KIRI: Image Container (stacks vertically on mobile) */}
         <motion.div
           initial={{ opacity: 0, x: -50 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="relative w-full max-w-xs md:max-w-sm shrink-0"
+          className="relative w-full max-w-xs md:max-w-sm"
         >
           {/* Aksen Background Solid */}
           <div className="absolute inset-0 bg-zinc-800/10 rounded-[32px] transform translate-x-4 translate-y-4 -rotate-3" />
@@ -48,20 +48,20 @@ export default function About({ dict }: AboutProps) {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="flex-1 space-y-6"
+          className="flex-1 w-full min-w-0 space-y-6"
         >
           {/* Sapaan dengan Aksen Solid Color (Tetap menggunakan Flexbox responsif) */}
           <h2 className="flex flex-col items-start gap-3 md:gap-4 text-3xl md:text-4xl font-black text-brand-text uppercase">
             {/* Baris 1: Sapaan & Nama */}
             <div className="flex flex-wrap items-center gap-x-3 gap-y-3">
               <span>{dict.greeting}</span>
-              <span className="bg-brand-blue text-white px-3 py-1 rounded-xl whitespace-nowrap -rotate-1 shadow-sm">
+              <span className="bg-brand-blue text-white px-3 py-1 rounded-xl lg:whitespace-nowrap -rotate-1 shadow-sm">
                 {dict.name}
               </span>
             </div>
 
             {/* Baris 2: Role */}
-            <span className="bg-brand-mint text-brand-text px-3 py-1 rounded-xl whitespace-nowrap rotate-1 shadow-sm">
+            <span className="bg-brand-mint text-brand-text px-3 py-1 rounded-xl lg:whitespace-nowrap rotate-1 shadow-sm">
               {dict.role}
             </span>
           </h2>
