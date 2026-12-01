@@ -30,27 +30,30 @@
     "list": [
       {
         "company": "PT Telkom Witel Jakarta Centrum",
+        "logo": "/images/logos/telkom.png",
         "role": "Web Developer Intern",
         "period": "Apr 2025 - Jul 2025",
         "location": "Jakarta, Indonesia",
         "description": [
-          "Developed a web-based Security Report application to support security reporting and information management.",
-          "Contributed to designing and implementing application features based on organizational requirements.",
-          "Built functional and user-friendly web interfaces to support reporting workflows.",
-          "Collaborated with team members to ensure the application met operational needs and requirements."
+          "Developed a web-based Security Report System with one fellow developer to replace the previous system for reporting security officers’ activities (24 hours, 3 shifts), which had been conducted via a WhatsApp group and was difficult to compile.",
+          "Designed the UI/UX in Figma and implemented it in React.js as the lead frontend developer: the mobile interface for security officers (report forms + photo uploads) and the desktop interface for admins (dashboard, officer & branch management, report archives).",
+          "Integrated the frontend with the backend (Node.js/Express.js) via a REST API using role-based JWT authentication.",
+          "Conducted hands-on testing with security officers and refined the UI based on their feedback: added report filters (branch, type, time range) and adjusted element sizes for mobile devices."
         ],
         "technologies": ["React.js", "Node.js", "Express.js", "Tailwind CSS", "MySQL", "JWT", "Figma", "Postman", "GitHub"]
       },
       {
         "company": "Dana Pensiun Pegawai Perum Peruri (DAPETRI)",
+        "logo": "/images/logos/dapetri.png",
         "role": "Freelance Web Developer",
         "period": "Apr 2026 - Jun 2026",
         "location": "Remote",
         "description": [
-          "Designed and developed a web-based pensioner membership monitoring system.",
-          "Implemented AES-256 encryption to protect sensitive personal information.",
-          "Built features for pensioner data management, document administration, and attendance monitoring.",
-          "Implemented role-based access control and audit logging to support application security and activity tracking."
+          "eveloped a web-based pensioner survival verification (self-reporting) system for approximately 1,600 participants, designed to replace manual verification via telephone by one administrative staff member a process that could take up to one day per participant.",
+          "Built a self-reporting feature using live capture of a facial photo and ID card via the device’s camera, with an interface and login workflow designed to be senior-friendly.",
+          "Secured personal data and identity documents (ID cards, family cards) using AES-256-CBC and a unique key per retiree (SHA-256), as well as PIN hashing with Bcrypt.",
+          "Designed an audit log that records data values before and after each change to track administrative activities.",
+          "Passed 54 black-box test scenarios (100%), with a PDF document encryption time of just 8.47 ms for a 1.1 MB file."
         ],
         "technologies": ["PHP", "Tailwind CSS", "MySQL", "Alpine.js", "Balsamiq"]
       }
