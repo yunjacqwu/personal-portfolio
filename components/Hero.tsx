@@ -137,30 +137,20 @@ export default function Hero({ dict }: HeroProps) {
               </div>
 
               {/* Bento Detail Bawah: Glassmorphism elegan, transparan tanpa warna ngejreng */}
-              <div className="absolute bottom-6 left-3 right-3 md:left-6 md:right-6 flex items-center justify-between gap-2 text-white p-2 md:p-4 bg-white/10 rounded-full shadow-lg backdrop-blur-md border border-white/10">
+              <div className="absolute bottom-6 left-3 md:left-6 w-max flex items-center gap-3 text-white p-2 md:p-3 bg-white/10 rounded-full shadow-lg backdrop-blur-md border border-white/10">
                 <div className="flex items-center gap-3">
-                  <Image
-                    src="/images/hero5.jpg"
-                    alt="Foto Profil brian"
-                    width={40}
-                    height={40}
-                    className="rounded-full aspect-square border border-white/20 object-cover"
-                  />
-                  <div>
-                    <p className="text-base font-black text-white/90">@brianp.e</p>
-                    <div className="flex items-center gap-1.5">
-                      {/* Titik neon cyan menyala */}
-                      <div className="w-2.5 h-2.5 bg-cyan-400 rounded-full shadow-[0_0_10px_2px_rgba(34,211,238,0.8)]" />
-                      <p className="text-xs font-bold text-white/90">Online</p>
-                    </div>
+                  <div className="relative shrink-0">
+                    <Image
+                      src="/images/hero5.jpg"
+                      alt="Foto Profil brian"
+                      width={40}
+                      height={40}
+                      className="rounded-full aspect-square border border-white/20 object-cover"
+                    />
+                    {/* Titik online di tepi foto, gaya status Discord */}
+                    <span className="absolute bottom-0 right-0 w-3 h-3 bg-cyan-400 rounded-full border-2 border-black/60 shadow-[0_0_8px_2px_rgba(34,211,238,0.8)]" />
                   </div>
                 </div>
-                <a
-                  href="#contact"
-                  className="px-4 py-1.5 bg-white/20 hover:bg-white/30 text-white text-xs font-black rounded-full transition-colors backdrop-blur-sm"
-                >
-                  Contact Me
-                </a>
               </div>
             </motion.div>
           </div>
