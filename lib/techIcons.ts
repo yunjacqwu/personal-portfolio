@@ -2,7 +2,6 @@
 const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons";
 
 const icons: Record<string, string> = {
-  Laravel: `${DEVICON}/laravel/laravel-original.svg`,
   ReactJS: `${DEVICON}/react/react-original.svg`,
   "React.js": `${DEVICON}/react/react-original.svg`,
   "Node.js": `${DEVICON}/nodejs/nodejs-original.svg`,
