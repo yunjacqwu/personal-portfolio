@@ -33,7 +33,7 @@ export default function About({ dict }: AboutProps) {
           {/* Frame Foto Utama */}
           <div className="relative aspect-[4/5] bg-purple-50/70 rounded-[32px] shadow-xl border border-brand-purple/15 overflow-hidden z-10">
             <Image
-              src="/images/about1.jpg"
+              src="/images/about1.jpeg"
               alt="Profil"
               fill
               sizes="(max-width: 768px) 100vw, 384px"
