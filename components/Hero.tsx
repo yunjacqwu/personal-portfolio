@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useMotionValue, useTransform, useSpring } from "framer-motion";
-import { Briefcase, Mail } from "lucide-react";
+import { Briefcase, Mail, MapPin } from "lucide-react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import MagneticButton from "@/components/effects/MagneticButton";
@@ -137,7 +137,7 @@ export default function Hero({ dict }: HeroProps) {
               </div>
 
               {/* Bento Detail Bawah: Glassmorphism elegan, transparan tanpa warna ngejreng */}
-              <div className="absolute bottom-6 left-3 md:left-6 w-max flex items-center gap-3 text-white p-2 md:p-3 bg-white/10 rounded-full shadow-lg backdrop-blur-md border border-white/10">
+              <div className="absolute bottom-6 left-3 right-3 md:left-6 md:right-6 flex items-center gap-2 text-white py-2 px-2 md:py-3 md:px-3 bg-white/10 rounded-full shadow-lg backdrop-blur-md border border-white/10">
                 <div className="flex items-center gap-3">
                   <div className="relative shrink-0">
                     <Image
@@ -150,6 +150,10 @@ export default function Hero({ dict }: HeroProps) {
                     {/* Titik online di tepi foto, gaya status Discord */}
                     <span className="absolute bottom-0 right-0 w-3 h-3 bg-cyan-400 rounded-full border-2 border-black/60 shadow-[0_0_8px_2px_rgba(34,211,238,0.8)]" />
                   </div>
+                  <p className="flex items-center gap-1.5 text-xs font-bold text-white/90">
+                    <MapPin className="w-3.5 h-3.5 shrink-0" />
+                    Tangerang, Indonesia
+                  </p>
                 </div>
               </div>
             </motion.div>
