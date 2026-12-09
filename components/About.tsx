@@ -1,8 +1,11 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Download } from "lucide-react";
 import Image from "next/image";
+
+const PHOTOS = ["/images/about1.jpeg", "/images/about2.jpeg"];
 
 interface AboutProps {
   dict: {
@@ -16,6 +19,20 @@ interface AboutProps {
 }
 
 export default function About({ dict }: AboutProps) {
+  // Foto bergantian setiap halaman di-refresh; default 0 agar SSR dan load pertama sama
+  const [photo, setPhoto] = useState(0);
+
+  useEffect(() => {
+    try {
+      const last = Number(localStorage.getItem("aboutPhoto") ?? 1);
+      const next = last === 0 ? 1 : 0;
+      localStorage.setItem("aboutPhoto", String(next));
+      setPhoto(next);
+    } catch {
+      // Storage diblokir browser: tetap pakai foto pertama
+    }
+  }, []);
+
   return (
     <section id="about" className="scroll-mt-14 py-8 md:py-12 ">
       <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16 max-w-5xl mx-auto px-6">
@@ -33,7 +50,7 @@ export default function About({ dict }: AboutProps) {
           {/* Frame Foto Utama */}
           <div className="relative aspect-[4/5] bg-purple-50/70 rounded-[32px] shadow-xl border border-brand-purple/15 overflow-hidden z-10">
             <Image
-              src="/images/about1.jpeg"
+              src={PHOTOS[photo]}
               alt="Profil"
               fill
               sizes="(max-width: 768px) 100vw, 384px"
